@@ -12,18 +12,18 @@ interface Dish {
 const featuredDishes: Dish[] = [
   {
     id: 1,
-    name: 'Pasta alla Norma',
-    description: 'Traditional Sicilian pasta with eggplant, tomatoes, and ricotta salata',
-    price: '£14.50',
-    image: '/images/dishes/pasta-norma.jpg',
+    name: 'Arancini',
+    description: 'Traditional Sicilian arancini with mozzarella, parmesan, and breadcrumbs',
+    price: '£8.50',
+    image: '/images/dishes/arancini.jpg',
     category: 'Primi',
   },
   {
     id: 2,
-    name: 'Involtini di Pesce Spada',
-    description: 'Sicilian swordfish rolls with breadcrumbs, capers, and raisins',
-    price: '£16.50',
-    image: '/images/dishes/swordfish-rolls.jpg',
+    name: 'Pizza Napoletana',
+    description: 'Traditional pizza with mozzarella, tomatoes, anchovies and oregano',
+    price: '£12.50',
+    image: '/images/dishes/pizza.jpg',
     category: 'Secondi',
   },
   {
@@ -31,7 +31,7 @@ const featuredDishes: Dish[] = [
     name: 'Cannoli Siciliani',
     description: 'Crispy pastry tubes filled with sweet ricotta cream',
     price: '£8.50',
-    image: '/images/dishes/cannoli.jpg',
+    image: '/images/dishes/cannoli.avif',
     category: 'Dolci',
   },
 ];

@@ -4,8 +4,18 @@ const About: React.FC = () => {
   return (
     <div className="min-h-screen bg-wall">
       {/* Hero Section */}
-      <div className="relative h-[30vh] bg-primary-600">
-        <div className="absolute inset-0 bg-primary-600" />
+      <div className="relative h-[30vh]">
+        <div className="absolute inset-0 bg-primary-600">
+          {/* Decorative Swordfish SVG */}
+          <div className="absolute inset-0 overflow-hidden">
+            <img 
+              src="/images/swordfish.svg" 
+              alt="" 
+              className="absolute -right-8 top-1/2 transform -translate-y-1/2 text-white/10 w-[700px] opacity-10"
+              aria-hidden="true"
+            />
+          </div>
+        </div>
         <div className="relative h-full flex items-center justify-center">
           <h1 className="text-5xl md:text-7xl font-serif text-white text-center px-4 font-bold drop-shadow-lg">
             La Nostra Storia
