@@ -6,10 +6,10 @@ const About: React.FC = () => {
       {/* Hero Section */}
       <div className="relative h-[30vh]">
         <div className="absolute inset-0 bg-primary-600">
-          {/* Decorative Swordfish SVG */}
+          {/* Decorative Octopus SVG */}
           <div className="absolute inset-0 overflow-hidden">
             <img 
-              src="/images/swordfish.svg" 
+              src="/images/octopus.svg" 
               alt="" 
               className="absolute -right-8 top-1/2 transform -translate-y-1/2 text-white/10 w-[700px] opacity-10"
               aria-hidden="true"
@@ -72,35 +72,6 @@ const About: React.FC = () => {
               </div>
               <h3 className="text-xl font-serif text-charcoal mb-3">Community</h3>
               <p className="text-charcoal/80">We believe in creating a warm, welcoming atmosphere where everyone feels like family.</p>
-            </div>
-          </div>
-        </section>
-
-        {/* Team Section */}
-        <section className="mb-20">
-          <h2 className="text-3xl font-serif text-charcoal mb-12 text-center italic">Meet Our Family</h2>
-          <div className="grid md:grid-cols-2 gap-12">
-            <div className="bg-white/90 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform border border-primary-100">
-              <div className="h-72 bg-mint/20"></div>
-              <div className="p-8">
-                <h3 className="text-2xl font-serif text-charcoal mb-2">Chef Marco</h3>
-                <p className="text-accent-500 mb-4 text-lg">Head Chef</p>
-                <p className="text-charcoal/80 leading-relaxed">
-                  With over 20 years of experience in Italian cuisine, Chef Marco brings his passion 
-                  for authentic Southern Italian flavors to every dish he creates.
-                </p>
-              </div>
-            </div>
-            <div className="bg-white/90 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform border border-primary-100">
-              <div className="h-72 bg-mint/20"></div>
-              <div className="p-8">
-                <h3 className="text-2xl font-serif text-charcoal mb-2">Eleonora</h3>
-                <p className="text-accent-500 mb-4 text-lg">Restaurant Manager</p>
-                <p className="text-charcoal/80 leading-relaxed">
-                  Eleonora ensures every guest receives the warm, welcoming experience that makes 
-                  La Dolce Vita feel like home.
-                </p>
-              </div>
             </div>
           </div>
         </section>

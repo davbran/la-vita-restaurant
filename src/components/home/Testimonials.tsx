@@ -63,7 +63,7 @@ const Testimonials: React.FC = () => {
           Cosa Dicono i Nostri Clienti
         </h2>
         <div className="max-w-3xl mx-auto">
-          <div className="relative">
+          <div className="relative min-h-[300px] md:min-h-[250px]">
             {testimonials.map((testimonial, index) => (
               <div
                 key={testimonial.id}
@@ -71,11 +71,11 @@ const Testimonials: React.FC = () => {
                   index === currentIndex ? 'opacity-100' : 'opacity-0'
                 }`}
               >
-                <div className="bg-white/80 backdrop-blur-sm p-8 rounded-2xl shadow-lg">
+                <div className="bg-white/80 backdrop-blur-sm p-6 md:p-8 rounded-2xl shadow-lg h-full flex flex-col">
                   <div className="flex justify-center mb-4">
                     {renderStars(testimonial.rating)}
                   </div>
-                  <p className="text-lg text-charcoal/80 mb-6 text-center italic leading-relaxed">
+                  <p className="text-base md:text-lg text-charcoal/80 mb-6 text-center italic leading-relaxed flex-grow">
                     "{testimonial.comment}"
                   </p>
                   <div className="text-center">
