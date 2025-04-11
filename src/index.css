@@ -17,7 +17,7 @@
     @apply font-serif;
   }
 
-  a {
+  a:not([class*="bg-"]) {
     @apply text-charcoal hover:text-accent-500 transition-colors;
   }
 }
