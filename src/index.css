@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  
+  body {
+    @apply font-sans text-charcoal bg-wall min-h-screen m-0 p-0;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+
+  a {
+    @apply text-charcoal hover:text-coral transition-colors;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section {
+    @apply py-16;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-serif text-center mb-12 text-charcoal;
+  }
+
+  .btn-primary {
+    @apply bg-coral hover:bg-coral/90 text-white px-6 py-3 rounded-md transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-mint hover:bg-mint/90 text-charcoal px-6 py-3 rounded-md transition-colors;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-md overflow-hidden transition-transform hover:scale-105;
+  }
+
+  .menu-item {
+    @apply bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all;
+  }
+
+  .tag {
+    @apply inline-block px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .tag-category {
+    @apply bg-mint/20 text-cactus;
+  }
+
+  .tag-dietary {
+    @apply bg-purple/20 text-purple;
+  }
+}
