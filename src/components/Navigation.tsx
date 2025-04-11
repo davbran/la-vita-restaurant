@@ -9,7 +9,7 @@ const Navigation: React.FC = () => {
   };
 
   return (
-    <nav className="bg-white shadow-md">
+    <nav className="bg-primary-600 shadow-md">
       <div className="container mx-auto px-4">
         <div className="flex justify-between items-center h-16">
           <Link to="/" className="text-2xl font-serif text-coral">
@@ -18,23 +18,23 @@ const Navigation: React.FC = () => {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex space-x-8">
-            <Link to="/" className="text-charcoal hover:text-coral transition-colors">
+            <Link to="/" className="text-white hover:text-coral transition-colors">
               Home
             </Link>
-            <Link to="/menu" className="text-charcoal hover:text-coral transition-colors">
+            <Link to="/menu" className="text-white hover:text-coral transition-colors">
               Menu
             </Link>
-            <Link to="/about" className="text-charcoal hover:text-coral transition-colors">
+            <Link to="/about" className="text-white hover:text-coral transition-colors">
               About
             </Link>
-            <Link to="/contact" className="text-charcoal hover:text-coral transition-colors">
+            <Link to="/contact" className="text-white hover:text-coral transition-colors">
               Contact
             </Link>
           </div>
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden text-charcoal hover:text-coral transition-colors"
+            className="md:hidden text-white hover:text-coral transition-colors"
             onClick={toggleMenu}
             aria-label="Toggle menu"
           >
@@ -65,28 +65,28 @@ const Navigation: React.FC = () => {
           <div className="px-2 pt-2 pb-3 space-y-1">
             <Link
               to="/"
-              className="block px-3 py-2 text-charcoal hover:text-coral transition-colors"
+              className="block px-3 py-2 text-white hover:text-coral transition-colors"
               onClick={() => setIsMenuOpen(false)}
             >
               Home
             </Link>
             <Link
               to="/menu"
-              className="block px-3 py-2 text-charcoal hover:text-coral transition-colors"
+              className="block px-3 py-2 text-white hover:text-coral transition-colors"
               onClick={() => setIsMenuOpen(false)}
             >
               Menu
             </Link>
             <Link
               to="/about"
-              className="block px-3 py-2 text-charcoal hover:text-coral transition-colors"
+              className="block px-3 py-2 text-white hover:text-coral transition-colors"
               onClick={() => setIsMenuOpen(false)}
             >
               About
             </Link>
             <Link
               to="/contact"
-              className="block px-3 py-2 text-charcoal hover:text-coral transition-colors"
+              className="block px-3 py-2 text-white hover:text-coral transition-colors"
               onClick={() => setIsMenuOpen(false)}
             >
               Contact

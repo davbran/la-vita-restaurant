@@ -18,7 +18,7 @@ const Hero: React.FC = () => {
   }, []);
 
   return (
-    <div className="relative h-[70vh] overflow-hidden">
+    <div className="relative h-[80vh] overflow-hidden">
       {/* Image Carousel */}
       <div className="absolute inset-0">
         {images.map((image, index) => (
@@ -28,7 +28,7 @@ const Hero: React.FC = () => {
               index === currentImageIndex ? 'opacity-100' : 'opacity-0'
             }`}
           >
-            <div className="absolute inset-0 bg-charcoal/40 z-10" />
+            <div className="absolute inset-0 bg-primary-600 z-10" />
             <img
               src={image}
               alt={`Restaurant image ${index + 1}`}
@@ -40,22 +40,22 @@ const Hero: React.FC = () => {
 
       {/* Content */}
       <div className="relative z-20 h-full flex flex-col items-center justify-center text-white text-center px-4">
-        <h1 className="text-5xl md:text-6xl font-serif mb-4">
+        <h1 className="text-6xl md:text-7xl font-serif mb-4 italic">
           La Dolce Vita
         </h1>
-        <p className="text-xl md:text-2xl mb-8">
+        <p className="text-xl md:text-2xl mb-8 font-light">
           Authentic Southern Italian & Sicilian Cuisine
         </p>
         <div className="space-x-4">
           <a
             href="/menu"
-            className="btn-primary"
+            className="btn-primary rounded-full px-8 py-3 text-lg"
           >
             View Menu
           </a>
           <a
             href="/contact"
-            className="bg-white/20 hover:bg-white/30 text-white px-8 py-3 rounded-md transition-colors"
+            className="bg-white/20 hover:bg-white/30 text-white px-8 py-3 rounded-full transition-colors text-lg"
           >
             Make a Reservation
           </a>
@@ -68,7 +68,7 @@ const Hero: React.FC = () => {
           <button
             key={index}
             className={`w-3 h-3 rounded-full transition-colors ${
-              index === currentImageIndex ? 'bg-white' : 'bg-white/50'
+              index === currentImageIndex ? 'bg-coral' : 'bg-white/50'
             }`}
             onClick={() => setCurrentImageIndex(index)}
             aria-label={`Go to slide ${index + 1}`}

@@ -48,7 +48,7 @@ const Testimonials: React.FC = () => {
       <span
         key={index}
         className={`text-xl ${
-          index < rating ? 'text-terracotta' : 'text-gray-300'
+          index < rating ? 'text-coral' : 'text-gray-300'
         }`}
       >
         ★
@@ -57,10 +57,10 @@ const Testimonials: React.FC = () => {
   };
 
   return (
-    <section className="py-16 bg-azure/5">
+    <section className="py-20 bg-sand">
       <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-serif text-center mb-12 text-azure">
-          What Our Guests Say
+        <h2 className="text-3xl md:text-4xl font-serif text-center mb-12 text-charcoal italic">
+          Cosa Dicono i Nostri Clienti
         </h2>
         <div className="max-w-3xl mx-auto">
           <div className="relative">
@@ -71,16 +71,16 @@ const Testimonials: React.FC = () => {
                   index === currentIndex ? 'opacity-100' : 'opacity-0'
                 }`}
               >
-                <div className="bg-white p-8 rounded-lg shadow-md">
+                <div className="bg-white/80 backdrop-blur-sm p-8 rounded-2xl shadow-lg">
                   <div className="flex justify-center mb-4">
                     {renderStars(testimonial.rating)}
                   </div>
-                  <p className="text-lg text-azure/80 mb-6 text-center italic">
+                  <p className="text-lg text-charcoal/80 mb-6 text-center italic leading-relaxed">
                     "{testimonial.comment}"
                   </p>
                   <div className="text-center">
-                    <p className="font-serif text-azure">{testimonial.name}</p>
-                    <p className="text-azure/60 text-sm">{testimonial.role}</p>
+                    <p className="font-serif text-charcoal text-lg">{testimonial.name}</p>
+                    <p className="text-coral text-sm">{testimonial.role}</p>
                   </div>
                 </div>
               </div>
@@ -91,7 +91,7 @@ const Testimonials: React.FC = () => {
               <button
                 key={index}
                 className={`w-3 h-3 rounded-full transition-colors ${
-                  index === currentIndex ? 'bg-terracotta' : 'bg-terracotta/30'
+                  index === currentIndex ? 'bg-coral' : 'bg-coral/30'
                 }`}
                 onClick={() => setCurrentIndex(index)}
                 aria-label={`Go to testimonial ${index + 1}`}

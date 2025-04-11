@@ -2,48 +2,37 @@ import React from 'react';
 
 const Menu: React.FC = () => {
   return (
-    <div>
-      <div className="bg-charcoal text-white py-16">
-        <div className="container mx-auto px-4 text-center">
-          <h1 className="text-4xl md:text-5xl font-serif mb-4">Our Menu</h1>
-          <p className="text-xl max-w-2xl mx-auto">
-            Discover our authentic Southern Italian and Sicilian dishes, made with the finest ingredients
-            and traditional recipes passed down through generations.
-          </p>
+    <div className="min-h-screen bg-wall">
+      {/* Hero Section */}
+      <div className="relative h-[30vh]">
+        <div className="absolute inset-0 bg-primary-600" />
+        <div className="relative h-full flex items-center justify-center">
+          <h1 className="text-5xl md:text-7xl font-serif text-white text-center px-4 font-bold drop-shadow-lg">
+            Our Menu
+          </h1>
         </div>
       </div>
 
-      <div className="container mx-auto px-4 py-12">
-        <div className="w-full aspect-[3/4] max-w-4xl mx-auto shadow-lg rounded-lg overflow-hidden">
-          <iframe 
-            src="https://docs.google.com/document/d/e/2PACX-1vSY9iMYrnP07l5Rri5RnVCnMYKQHbmN9T2o6XPym4TIiD1pN_o_tvMydmANEuvi3_KWpLJvXTGZLZF3/pub?embedded=true" 
-            className="w-full h-full border-0"
-            title="La Dolce Vita Menu"
-          />
-        </div>
+      {/* Menu Content */}
+      <div className="container mx-auto px-4 py-16">
+        <div className="max-w-4xl mx-auto">
+          {/* Menu Introduction */}
+          <div className="text-center mb-12">
+            <p className="text-lg text-charcoal/80">
+              Our menu celebrates the rich flavors of Southern Italy, featuring traditional recipes 
+              passed down through generations. Each dish is prepared with authentic ingredients 
+              and served with love.
+            </p>
+          </div>
 
-        <div className="text-center mt-8">
-          <a
-            href="https://docs.google.com/document/d/e/2PACX-1vSY9iMYrnP07l5Rri5RnVCnMYKQHbmN9T2o6XPym4TIiD1pN_o_tvMydmANEuvi3_KWpLJvXTGZLZF3/pub?embedded=true"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary inline-flex items-center"
-          >
-            <svg 
-              className="w-4 h-4 mr-2" 
-              fill="none" 
-              stroke="currentColor" 
-              viewBox="0 0 24 24"
-            >
-              <path 
-                strokeLinecap="round" 
-                strokeLinejoin="round" 
-                strokeWidth={2} 
-                d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-              />
-            </svg>
-            View Full Menu
-          </a>
+          {/* Embedded Menu */}
+          <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-8 shadow-lg border border-primary-100">
+            <iframe
+              src="https://docs.google.com/document/d/e/2PACX-1vSY9iMYrnP07l5Rri5RnVCnMYKQHbmN9T2o6XPym4TIiD1pN_o_tvMydmANEuvi3_KWpLJvXTGZLZF3/pub?embedded=true"
+              className="w-full h-[800px] border-0"
+              title="La Dolce Vita Menu"
+            />
+          </div>
         </div>
       </div>
     </div>
