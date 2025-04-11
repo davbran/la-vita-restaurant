@@ -1,5 +1,4 @@
 import React from 'react';
-import Hero from '../components/home/Hero';
 import Introduction from '../components/home/Introduction';
 import FeaturedDishes from '../components/home/FeaturedDishes';
 import Testimonials from '../components/home/Testimonials';
@@ -38,14 +37,14 @@ const Home: React.FC = () => {
 
       {/* Main Content */}
       <main className="flex-grow">
-        <div className="container mx-auto px-4 py-12">
-          <section className="mb-4">
+        <div className="container mx-auto px-4 py-8">
+          <section className="mb-8">
             <Introduction />
           </section>
-          <section className="mb-4">
+          <section className="mb-8">
             <FeaturedDishes />
           </section>
-          <section className="mb-48">
+          <section className="mb-32">
             <Testimonials />
           </section>
         </div>
