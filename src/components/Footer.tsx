@@ -5,10 +5,20 @@ const Footer: React.FC = () => {
   return (
     <footer className="bg-primary-600 text-white">
       <div className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+          {/* Logo and Brand */}
+          <div className="flex flex-col items-center md:items-start">
+            <img 
+              src="/logos/svg/logo-grayscale-inverted.svg" 
+              alt="La Dolce Vita" 
+              className="h-16 w-auto mb-4"
+            />
+            <p className="text-primary-100 font-brand text-sm">Authentic Italian Cuisine in Cardiff</p>
+          </div>
+
           {/* Contact Information */}
           <div>
-            <h3 className="text-xl font-serif mb-4 italic text-mint">Contact Us</h3>
+            <h3 className="text-xl font-brand mb-4 text-mint">Contact Us</h3>
             <p className="text-primary-100">5 Wellfield Road</p>
             <p className="text-primary-100">Cardiff, CF24 3NZ</p>
             <p className="text-primary-100">Wales, United Kingdom</p>
@@ -18,7 +28,7 @@ const Footer: React.FC = () => {
 
           {/* Opening Hours */}
           <div>
-            <h3 className="text-xl font-serif mb-4 italic text-mint">Opening Hours</h3>
+            <h3 className="text-xl font-brand mb-4 text-mint">Opening Hours</h3>
             <p className="text-primary-100">Monday - Friday: 11:00 - 23:00</p>
             <p className="text-primary-100">Saturday: 10:00 - 00:00</p>
             <p className="text-primary-100">Sunday: 10:00 - 22:00</p>
@@ -26,12 +36,12 @@ const Footer: React.FC = () => {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-xl font-serif mb-4 italic text-mint">Quick Links</h3>
+            <h3 className="text-xl font-brand mb-4 text-mint">Quick Links</h3>
             <ul className="space-y-2">
               <li>
                 <Link 
                   to="/menu" 
-                  className="inline-block text-primary-100 hover:text-white transition-colors py-1 px-3 rounded-md hover:bg-primary-500"
+                  className="inline-block text-primary-100 hover:text-white transition-colors py-1 px-3 rounded-md hover:bg-primary-500 font-brand"
                 >
                   Menu
                 </Link>
@@ -39,7 +49,7 @@ const Footer: React.FC = () => {
               <li>
                 <Link 
                   to="/about" 
-                  className="inline-block text-primary-100 hover:text-white transition-colors py-1 px-3 rounded-md hover:bg-primary-500"
+                  className="inline-block text-primary-100 hover:text-white transition-colors py-1 px-3 rounded-md hover:bg-primary-500 font-brand"
                 >
                   About Us
                 </Link>
@@ -47,7 +57,7 @@ const Footer: React.FC = () => {
               <li>
                 <Link 
                   to="/contact" 
-                  className="inline-block text-primary-100 hover:text-white transition-colors py-1 px-3 rounded-md hover:bg-primary-500"
+                  className="inline-block text-primary-100 hover:text-white transition-colors py-1 px-3 rounded-md hover:bg-primary-500 font-brand"
                 >
                   Contact
                 </Link>
@@ -82,7 +92,7 @@ const Footer: React.FC = () => {
 
         {/* Copyright */}
         <div className="mt-8 text-center text-sm text-primary-100">
-          <p>&copy; {new Date().getFullYear()} La Dolce Vita. All rights reserved.</p>
+          <p className="font-brand">&copy; {new Date().getFullYear()} La Dolce Vita. All rights reserved.</p>
         </div>
       </div>
     </footer>

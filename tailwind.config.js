@@ -42,6 +42,7 @@ module.exports = {
       fontFamily: {
         'serif': ['Playfair Display', 'serif'],
         'sans': ['Open Sans', 'sans-serif'],
+        'brand': ['Cantata One', 'serif'],
       },
     },
   },

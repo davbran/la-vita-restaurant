@@ -15,17 +15,17 @@ const Home: React.FC = () => {
           {/* Logo as Main Heading */}
           <div className="mb-8">
             <img 
-              src="/images/main-logo.jpg" 
+              src="/logos/svg/logo-no-background.svg" 
               alt="La Dolce Vita" 
-              className="max-w-[300px] md:max-w-[500px] h-auto drop-shadow-lg"
+              className="max-w-[600px] md:max-w-[800px] h-auto drop-shadow-lg"
             />
           </div>
-          <p className="text-2xl md:text-3xl text-white mb-8 font-light">
+          <p className="text-2xl md:text-3xl text-white mb-8 font-brand">
             Authentic Southern Italian Cuisine in Cardiff
           </p>
           <a 
             href="/menu" 
-            className="inline-block bg-accent-400 hover:bg-accent-500 text-white text-lg px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all"
+            className="inline-block bg-accent-400 hover:bg-accent-500 text-white text-lg px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all font-brand"
           >
             View Our Menu
           </a>
