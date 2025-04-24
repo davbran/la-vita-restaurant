@@ -5,16 +5,7 @@ const Footer: React.FC = () => {
   return (
     <footer className="bg-primary-600 text-white">
       <div className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          {/* Logo and Brand */}
-          <div className="flex flex-col items-center md:items-start">
-            <img 
-              src="/logos/svg/logo-grayscale-inverted.svg" 
-              alt="La Dolce Vita" 
-              className="h-16 w-auto mb-4"
-            />
-            <p className="text-primary-100 font-brand text-sm">Authentic Italian Cuisine in Cardiff</p>
-          </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
 
           {/* Contact Information */}
           <div>
@@ -22,16 +13,22 @@ const Footer: React.FC = () => {
             <p className="text-primary-100">5 Wellfield Road</p>
             <p className="text-primary-100">Cardiff, CF24 3NZ</p>
             <p className="text-primary-100">Wales, United Kingdom</p>
-            <p className="mt-2 text-primary-100">Phone: 029 2048 0161</p>
-            <p className="text-primary-100">Email: info@ladolcevita.co.uk</p>
+            <p className="mt-2 text-primary-100">
+              Phone: <a href="tel:02920480161" className="hover:text-coral transition-colors bg-primary-600 text-primary-200 px-2 py-1 rounded-md">029 2048 0161</a>
+            </p>
+            <p className="text-primary-100">
+              Email: <a href="mailto:info@ladolcevita.co.uk" className="hover:text-coral transition-colors bg-primary-600 text-primary-200 px-2 py-1 rounded-md">info@ladolcevita.co.uk</a>
+            </p>
           </div>
 
           {/* Opening Hours */}
           <div>
             <h3 className="text-xl font-brand mb-4 text-mint">Opening Hours</h3>
-            <p className="text-primary-100">Monday - Friday: 11:00 - 23:00</p>
-            <p className="text-primary-100">Saturday: 10:00 - 00:00</p>
-            <p className="text-primary-100">Sunday: 10:00 - 22:00</p>
+            <p className="text-primary-100">Monday: Closed</p>
+            <p className="text-primary-100">Tuesday: Closed</p>
+            <p className="text-primary-100">Wednesday-Friday: 17:00-22:00</p>
+            <p className="text-primary-100">Saturday: 12:00-15:00 & 17:00-22:00</p>
+            <p className="text-primary-100">Sunday: 12:00-15:00 & 17:00-22:00</p>
           </div>
 
           {/* Quick Links */}
@@ -41,7 +38,7 @@ const Footer: React.FC = () => {
               <li>
                 <Link 
                   to="/menu" 
-                  className="inline-block text-primary-100 hover:text-white transition-colors py-1 px-3 rounded-md hover:bg-primary-500 font-brand"
+                  className="inline-block text-primary-100 hover:text-white transition-colors py-1 px-3 rounded-md hover:bg-primary-500"
                 >
                   Menu
                 </Link>
@@ -49,7 +46,7 @@ const Footer: React.FC = () => {
               <li>
                 <Link 
                   to="/about" 
-                  className="inline-block text-primary-100 hover:text-white transition-colors py-1 px-3 rounded-md hover:bg-primary-500 font-brand"
+                  className="inline-block text-primary-100 hover:text-white transition-colors py-1 px-3 rounded-md hover:bg-primary-500"
                 >
                   About Us
                 </Link>
@@ -57,7 +54,7 @@ const Footer: React.FC = () => {
               <li>
                 <Link 
                   to="/contact" 
-                  className="inline-block text-primary-100 hover:text-white transition-colors py-1 px-3 rounded-md hover:bg-primary-500 font-brand"
+                  className="inline-block text-primary-100 hover:text-white transition-colors py-1 px-3 rounded-md hover:bg-primary-500"
                 >
                   Contact
                 </Link>

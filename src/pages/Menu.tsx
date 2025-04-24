@@ -7,7 +7,7 @@ const Menu: React.FC = () => {
       <div className="relative h-[30vh]">
         <div className="absolute inset-0 bg-primary-600">
           {/* Decorative Swordfish SVG */}
-          <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute inset-0">
             <img 
               src="/images/swordfish.svg" 
               alt="" 
@@ -17,7 +17,7 @@ const Menu: React.FC = () => {
           </div>
         </div>
         <div className="relative h-full flex items-center justify-center">
-          <h1 className="text-5xl md:text-7xl font-serif text-white text-center px-4 font-bold drop-shadow-lg">
+          <h1 className="text-5xl md:text-7xl font-brand text-white text-center px-4 font-bold drop-shadow-lg">
             Our Menu
           </h1>
         </div>
@@ -36,7 +36,7 @@ const Menu: React.FC = () => {
           </div>
 
           {/* Embedded Menu */}
-          <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-8 shadow-lg border border-primary-100">
+          <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-2 shadow-lg border border-primary-100">
             <iframe
               src="https://docs.google.com/document/d/e/2PACX-1vSY9iMYrnP07l5Rri5RnVCnMYKQHbmN9T2o6XPym4TIiD1pN_o_tvMydmANEuvi3_KWpLJvXTGZLZF3/pub?embedded=true"
               className="w-full h-[800px] border-0"

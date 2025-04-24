@@ -7,18 +7,14 @@ const Home: React.FC = () => {
   return (
     <div className="flex flex-col min-h-screen bg-wall">
       {/* Hero Section */}
-      <div className="relative h-[70vh]">
-        <div className="absolute inset-0 bg-primary-600">
+      <div className="relative h-[50vh] bg-primary-600">
+        {/* <div className="absolute inset-0 bg-primary-600">
          
-        </div>
+        </div> */}
         <div className="relative container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
           {/* Logo as Main Heading */}
           <div className="mb-8">
-            <img 
-              src="/logos/svg/logo-no-background.svg" 
-              alt="La Dolce Vita" 
-              className="max-w-[600px] md:max-w-[800px] h-auto drop-shadow-lg"
-            />
+            <h1 className="text-4xl md:text-5xl text-white mb-8 font-brand">La Dolce Vita</h1>
           </div>
           <p className="text-2xl md:text-3xl text-white mb-8 font-brand">
             Authentic Southern Italian Cuisine in Cardiff
