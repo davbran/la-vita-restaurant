@@ -4,7 +4,6 @@ interface Dish {
   id: number;
   name: string;
   description: string;
-  price?: string;
   image: string;
   category: string;
 }
@@ -14,7 +13,6 @@ const featuredDishes: Dish[] = [
     id: 1,
     name: 'Arancini',
     description: 'Traditional Sicilian arancini with mozzarella, parmesan, and breadcrumbs',
-    price: '£9',
     image: '/images/dishes/arancini.jpg',
     category: 'Primi',
   },
@@ -22,7 +20,6 @@ const featuredDishes: Dish[] = [
     id: 2,
     name: 'Pizza Napoletana',
     description: 'Traditional pizza with mozzarella, tomatoes, anchovies and oregano',
-    price: '£15',
     image: '/images/dishes/pizza.jpg',
     category: 'Secondi',
   },
@@ -58,12 +55,8 @@ const FeaturedDishes: React.FC = () => {
               <div className="p-4 sm:p-6">
                 <div className="flex justify-between items-start mb-2">
                   <h3 className="text-lg sm:text-xl font-brand text-charcoal">{dish.name}</h3>
-                  <span className="text-coral font-medium">{dish.price}</span>
                 </div>
                 <p className="text-sm sm:text-base text-charcoal/80 mb-4 leading-relaxed">{dish.description}</p>
-                <span className="tag tag-category rounded-full px-3 sm:px-4 py-1 text-xs sm:text-sm">
-                  {dish.category}
-                </span>
               </div>
             </div>
           ))}

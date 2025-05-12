@@ -36,11 +36,11 @@ const Gallery: React.FC = () => {
   return (
     <section className="py-12 bg-wall">
       <div className="container mx-auto px-4">
-        <h2 className="text-2xl sm:text-3xl md:text-4xl font-brand font-semibold text-center mb-6 sm:mb-8 text-charcoal">
+        {/* <h2 className="text-2xl sm:text-3xl md:text-4xl font-brand font-semibold text-center mb-6 sm:mb-8 text-charcoal">
           What's on!
-        </h2>
+        </h2> */}
 
-        <div className="relative max-w-2xl mx-auto">
+        <div className="relative max-w-md mx-auto">
           {/* Image Container */}
           <div className="relative rounded-lg overflow-hidden shadow-lg">
             <div className="aspect-w-4 aspect-h-3 sm:aspect-w-3 sm:aspect-h-2">
