@@ -7,11 +7,11 @@ const About: React.FC = () => {
       <div className="relative h-[30vh]">
         <div className="absolute inset-0 bg-primary-600">
           {/* Decorative Octopus SVG */}
-          <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute inset-0 z-0 ">
             <img 
               src="/images/octopus.svg" 
               alt="" 
-              className="absolute -right-8 top-1/2 transform -translate-y-1/2 text-white/10 w-[700px] opacity-10"
+              className="absolute -right-8 top-1/2 transform -translate-y-1/2 text-white/10 w-3/4 opacity-10"
               aria-hidden="true"
             />
           </div>
@@ -35,8 +35,7 @@ const About: React.FC = () => {
               with the vibrant community of Cardiff.
             </p>
             <p className="text-base sm:text-lg text-charcoal/80 leading-relaxed">
-              Every dish we serve tells a story - from the sun-drenched tomatoes of Sicily to the 
-              hand-rolled pasta of Naples. We believe in preserving traditional recipes while adding 
+              Every dish we serve tells a story - from the sun-drenched tomatoes of Sicily to the hand-stretched pizza of Naples. We believe in preserving traditional recipes while adding 
               our own creative touch, ensuring each meal is both authentic and memorable.
             </p>
           </div>

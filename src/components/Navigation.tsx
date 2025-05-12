@@ -12,7 +12,7 @@ const Navigation: React.FC = () => {
     <nav className="bg-primary-600">
       <div className="container mx-auto px-4">
         <div className="flex justify-between items-center h-20">
-          <Link to="/" className="flex items-center">
+          <Link to="/" className="flex items-center z-10">
             <img 
               src="/logos/svg/logo-no-background.svg" 
               alt="La Dolce Vita" 
@@ -21,17 +21,17 @@ const Navigation: React.FC = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex space-x-8">
-            <Link to="/" className="text-white bg-primary-600 hover:text-coral transition-colors">
+          <div className="hidden md:flex space-x-8 z-10">
+            <Link to="/" className="text-white bg-transparent hover:text-coral transition-colors">
               Home
             </Link>
-            <Link to="/menu" className="text-white bg-primary-600 hover:text-coral transition-colors">
+            <Link to="/menu" className="text-white bg-transparent hover:text-coral transition-colors">
               Menu
             </Link>
-            <Link to="/about" className="text-white bg-primary-600 hover:text-coral transition-colors">
+            <Link to="/about" className="text-white bg-transparent hover:text-coral transition-colors">
               About
             </Link>
-            <Link to="/contact" className="text-white bg-primary-600 hover:text-coral transition-colors">
+            <Link to="/contact" className="text-white bg-transparent hover:text-coral transition-colors">
               Contact
             </Link>
           </div>

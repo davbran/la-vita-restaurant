@@ -4,7 +4,7 @@ interface Dish {
   id: number;
   name: string;
   description: string;
-  price: string;
+  price?: string;
   image: string;
   category: string;
 }
@@ -14,7 +14,7 @@ const featuredDishes: Dish[] = [
     id: 1,
     name: 'Arancini',
     description: 'Traditional Sicilian arancini with mozzarella, parmesan, and breadcrumbs',
-    price: '£8.50',
+    price: '£9',
     image: '/images/dishes/arancini.jpg',
     category: 'Primi',
   },
@@ -22,16 +22,15 @@ const featuredDishes: Dish[] = [
     id: 2,
     name: 'Pizza Napoletana',
     description: 'Traditional pizza with mozzarella, tomatoes, anchovies and oregano',
-    price: '£12.50',
+    price: '£15',
     image: '/images/dishes/pizza.jpg',
     category: 'Secondi',
   },
   {
     id: 3,
-    name: 'Cannoli Siciliani',
-    description: 'Crispy pastry tubes filled with sweet ricotta cream',
-    price: '£8.50',
-    image: '/images/dishes/cannoli.avif',
+    name: 'Dessert of the day',
+    description: 'Delicious homemade desserts made daily',
+    image: '/images/dishes/dessert.jpg',
     category: 'Dolci',
   },
 ];

@@ -5,13 +5,13 @@ const Menu: React.FC = () => {
     <div className="min-h-screen bg-wall">
       {/* Hero Section */}
       <div className="relative h-[30vh]">
-        <div className="absolute inset-0 bg-primary-600">
+        <div className="absolute inset-0 bg-primary-600 z-0">
           {/* Decorative Swordfish SVG */}
           <div className="absolute inset-0">
             <img 
               src="/images/swordfish.svg" 
               alt="" 
-              className="absolute -right-8 top-1/2 transform -translate-y-1/2 text-white/10 w-[700px] opacity-10"
+              className="absolute -right-8 top-1/2 transform -translate-y-1/2 text-white/10 w-3/4 opacity-10"
               aria-hidden="true"
             />
           </div>

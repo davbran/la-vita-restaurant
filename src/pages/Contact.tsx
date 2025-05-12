@@ -7,11 +7,11 @@ const Contact: React.FC = () => {
       <div className="relative h-[30vh]">
         <div className="absolute inset-0 bg-primary-600">
           {/* Decorative Squid SVG */}
-          <div className="absolute inset-0 top-0">
+          <div className="absolute inset-0 z-0 top-10" >
             <img 
               src="/images/squid.svg" 
               alt="" 
-              className="absolute -right-8 top-1/2 transform -translate-y-1/2 text-white/10 w-[700px] opacity-10"
+              className="absolute -right-8 top-1/2 transform -translate-y-1/2 text-white/10 w-3/4 opacity-10"
               aria-hidden="true"
             />
           </div>
@@ -59,10 +59,8 @@ const Contact: React.FC = () => {
               <h3 className="text-xl sm:text-2xl font-brand text-charcoal mt-6 sm:mt-8 mb-3 sm:mb-4">Opening Hours</h3>
               <div className="space-y-1 sm:space-y-2 text-charcoal/80">
                 <p className="text-sm sm:text-base">Monday: Closed</p>
-                <p className="text-sm sm:text-base">Tuesday: Closed</p>
-                <p className="text-sm sm:text-base">Wednesday-Friday: 17:00-22:00</p>
-                <p className="text-sm sm:text-base">Saturday: 12:00-15:00 & 17:00-22:00</p>
-                <p className="text-sm sm:text-base">Sunday: 12:00-15:00 & 17:00-22:00</p>
+                <p className="text-sm sm:text-base">Tuesday-Friday: 17:00-22:00</p>
+                <p className="text-sm sm:text-base">Saturday-Sunday: 12:00-15:00 & 17:00-22:00</p>
               </div>
 
               <div className="mt-6 sm:mt-8">
