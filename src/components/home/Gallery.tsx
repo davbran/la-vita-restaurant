@@ -16,6 +16,11 @@ const galleryImages = [
     src: '/images/gallery/happyhour.jpg', 
     alt: 'Dessert'
   },
+  {
+    id: 4,
+    src: '/images/gallery/italian-menu.svg',
+    alt: 'Italian Menu'
+  },
 ];
 
 const Gallery: React.FC = () => {
