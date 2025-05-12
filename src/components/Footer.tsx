@@ -17,7 +17,7 @@ const Footer: React.FC = () => {
               Phone: <a href="tel:02920480161" className="hover:text-coral transition-colors bg-primary-600 text-primary-200 px-2 py-1 rounded-md">029 2048 0161</a>
             </p>
             <p className="text-primary-100">
-              Email: <a href="mailto:info@ladolcevita.co.uk" className="hover:text-coral transition-colors bg-primary-600 text-primary-200 px-2 py-1 rounded-md">info@ladolcevita.co.uk</a>
+              Email: <a href="mailto:ciao@ladolcevitacardiff.co.uk" className="hover:text-coral transition-colors bg-primary-600 text-primary-200 px-2 py-1 rounded-md">ciao@ladolcevitacardiff.co.uk</a>
             </p>
           </div>
 
