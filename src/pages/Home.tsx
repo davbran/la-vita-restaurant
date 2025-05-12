@@ -9,15 +9,17 @@ const Home: React.FC = () => {
     <div className="flex flex-col min-h-screen bg-wall">
       {/* Hero Section */}
       <div className="relative h-[50vh] bg-wall">
-       <div className="absolute inset-0">
-         <img src="/images/more-dishes.jpg" alt="Hero" className="w-full h-full object-cover" />
+        <div className="absolute inset-0">
+          <img src="/images/more-dishes.jpg" alt="Hero" className="w-full h-full object-cover" />
+          {/* Dark overlay for better text visibility */}
+          <div className="absolute inset-0 bg-black/40"></div>
         </div> 
         <div className="relative container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
           {/* Logo as Main Heading */}
           <div className="mb-8">
-            <h1 className="text-4xl md:text-5xl text-white mb-8 font-brand">La Dolce Vita</h1>
+            <img src="/logos/olivelogo.png" alt="Olive Logo" className="w-48 h-auto" />
           </div>
-          <p className="text-2xl md:text-3xl text-white mb-8 font-brand">
+          <p className="text-2xl md:text-3xl text-white mb-8 font-brand drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
             Authentic Southern Italian Cuisine in Cardiff
           </p>
           <a 

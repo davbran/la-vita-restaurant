@@ -13,11 +13,7 @@ const Navigation: React.FC = () => {
       <div className="container mx-auto px-4">
         <div className="flex justify-between items-center h-20">
           <Link to="/" className="flex items-center z-10">
-            <img 
-              src="/logos/svg/logo-no-background.svg" 
-              alt="La Dolce Vita" 
-              className="h-12 w-auto"
-            />
+            <h3 className="text-white text-2xl font-bold">La Dolce Vita</h3>
           </Link>
 
           {/* Desktop Navigation */}
