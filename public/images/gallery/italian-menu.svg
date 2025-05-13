@@ -21,7 +21,7 @@
   
   <circle cx="155" y="285" r="4" fill="#8b0000" />
   <text x="170" y="290" font-size="18" font-weight="bold">Bruschetta Pomodoro (V)</text>
-  <text x="370" y="290" font-size="18">Toasted bread topped with fresh tomatoes,</text>
+  <text x="390" y="290" font-size="18">Toasted bread topped with fresh tomatoes,</text>
   <text x="170" y="315" font-size="18">garlic, basil</text>
   
   <circle cx="155" y="345" r="4" fill="#8b0000" />
@@ -39,8 +39,7 @@
   
   <circle cx="155" y="500" r="4" fill="#8b0000" />
   <text x="170" y="505" font-size="18" font-weight="bold">Linguini con Funghi (V)</text>
-  <text x="370" y="505" font-size="18">w/ Creamy Mushroom Sauce</text>
-  <text x="600" y="505" font-size="18" font-weight="bold">Add chicken for £3</text>
+  <text x="370" y="505" font-size="18">w/ Creamy Mushroom Sauce (add chicken for £3)</text>
   
   <circle cx="155" y="535" r="4" fill="#8b0000" />
   <text x="170" y="540" font-size="18" font-weight="bold">Rigatoni Pasta alla Norma (V)</text>
@@ -79,9 +78,9 @@
   
   <circle cx="155" y="885" r="4" fill="#8b0000" />
   <text x="170" y="890" font-size="18" font-weight="bold">Mediterranean Salad (v)</text>
-  <text x="360" y="890" font-size="18">Roasted peppers, olives, onions, cherry</text>
+  <text x="380" y="890" font-size="18">Roasted peppers, olives, onions, cherry</text>
   <text x="170" y="915" font-size="18">tomatoes</text>
-  <text x="270" y="915" font-size="18" font-weight="bold">Add chicken for £3</text>
+  <text x="250" y="915" font-size="18">(add chicken for £3)</text>
   
   <!-- DESSERTS -->
   <text x="130" y="960" font-size="22" font-weight="bold" fill="#000">DESSERTS</text>
