@@ -18,7 +18,7 @@ const galleryImages = [
   },
   {
     id: 4,
-    src: '/images/gallery/italian-menu.svg',
+    src: '/images/gallery/lunch-menu.jpg',
     alt: 'Italian Menu'
   },
 ];
@@ -60,7 +60,7 @@ const Gallery: React.FC = () => {
           {/* Navigation Buttons */}
           <button
             onClick={prevSlide}
-            className="absolute left-2 sm:left-4 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white text-charcoal rounded-full p-1.5 sm:p-2 shadow-lg transition-all"
+            className="absolute left-2 sm:left-4 top-1/2 transform -translate-y-1/2 bg-coral/90 hover:bg-coral text-white rounded-full p-1.5 sm:p-2 shadow-lg"
             aria-label="Previous image"
           >
             <svg className="w-4 h-4 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -70,7 +70,7 @@ const Gallery: React.FC = () => {
 
           <button
             onClick={nextSlide}
-            className="absolute right-2 sm:right-4 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white text-charcoal rounded-full p-1.5 sm:p-2 shadow-lg transition-all"
+            className="absolute right-2 sm:right-4 top-1/2 transform -translate-y-1/2 bg-coral/90 hover:bg-coral text-white rounded-full p-1.5 sm:p-2 shadow-lg transition-all"
             aria-label="Next image"
           >
             <svg className="w-4 h-4 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

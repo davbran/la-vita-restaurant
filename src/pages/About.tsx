@@ -28,16 +28,21 @@ const About: React.FC = () => {
         {/* Story Section */}
         <section className="mb-12 sm:mb-20">
           <div className="max-w-3xl mx-auto bg-white/90 backdrop-blur-sm rounded-2xl p-6 sm:p-8 shadow-lg border border-primary-100">
-            <h2 className="text-2xl sm:text-3xl font-brand text-charcoal mb-4 sm:mb-6 text-center">A Taste of Southern Italy</h2>
-            <p className="text-base sm:text-lg text-charcoal/80 mb-4 sm:mb-6 leading-relaxed">
-              La Dolce Vita brings the authentic flavors of Southern Italy and Sicily to the heart of Cardiff. 
-              Our journey began with a simple mission: to share the rich culinary heritage of our homeland 
-              with the vibrant community of Cardiff.
-            </p>
-            <p className="text-base sm:text-lg text-charcoal/80 leading-relaxed">
-              Every dish we serve tells a story - from the sun-drenched tomatoes of Sicily to the hand-stretched pizza of Naples. We believe in preserving traditional recipes while adding 
-              our own creative touch, ensuring each meal is both authentic and memorable.
-            </p>
+            <h2 className="text-2xl sm:text-3xl font-brand text-charcoal mb-4 sm:mb-6 text-center">Our Family Story</h2>
+            <div className="space-y-4 sm:space-y-6">
+              <p className="text-base sm:text-lg text-charcoal/80 leading-relaxed">
+                At La Dolce Vita, we're more than just a restaurant—we're a family sharing our heritage on a plate. Our story begins with a beautiful blend of cultures: a Welsh mother and a Sicilian father whose passion for authentic italian food became our foundation.
+              </p>
+              <p className="text-base sm:text-lg text-charcoal/80 leading-relaxed">
+                Our father brought the sun-drenched flavors of Sicily to Wales, infusing our kitchen with generations of family recipes. Every dish carries the warmth of Mediterranean hospitality and the rustic charm of Sicilian tradition.
+              </p>
+              <p className="text-base sm:text-lg text-charcoal/80 leading-relaxed">
+                While our mother's Welsh roots keep us grounded in our local community, our father's Sicilian heritage provides the culinary inspiration that makes our restaurant unique. Together, we have created a place where family and food are celebrated equally.
+              </p>
+              <p className="text-base sm:text-lg text-charcoal/80 leading-relaxed">
+                We invite you to experience Sicily through our father's eyes—where every meal tells a story, every flavor has meaning, and every guest becomes part of our extended family.
+              </p>
+            </div>
           </div>
         </section>
 

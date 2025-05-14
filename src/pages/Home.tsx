@@ -1,7 +1,7 @@
 import React from 'react';
 import Introduction from '../components/home/Introduction';
 import FeaturedDishes from '../components/home/FeaturedDishes';
-import Testimonials from '../components/home/Testimonials';
+// import Testimonials from '../components/home/Testimonials';
 import Gallery from '../components/home/Gallery';
 
 const Home: React.FC = () => {
@@ -17,16 +17,16 @@ const Home: React.FC = () => {
         <div className="relative container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
           {/* Logo as Main Heading */}
           <div className="mb-8">
-            <img src="/logos/olivelogo.png" alt="Olive Logo" className="w-48 h-auto" />
+            <img src="/logos/svg/logo-no-background.svg" alt="Logo" className="w-82 h-auto" />
           </div>
           <p className="text-2xl md:text-3xl text-white mb-8 font-brand drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
             Authentic Southern Italian Cuisine in Cardiff
           </p>
           <a 
-            href="/menu" 
+            href="/contact" 
             className="inline-block bg-accent-400 hover:bg-accent-500 text-white text-lg px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all font-brand"
           >
-            View Our Menu
+            Book a Table
           </a>
         </div>
       </div>
@@ -43,9 +43,9 @@ const Home: React.FC = () => {
           <section className="mb-8">
             <Gallery />
           </section>
-          <section className="mb-32">
+          {/* <section className="mb-32">
             <Testimonials />
-          </section>
+          </section> */}
         </div>
       </main>
     </div>
