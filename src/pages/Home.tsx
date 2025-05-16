@@ -34,13 +34,13 @@ const Home: React.FC = () => {
       {/* Main Content */}
       <main className="flex-grow">
         <div className="container mx-auto px-4 py-8">
-          <section className="mb-8">
+          <section className="mb-4">
             <Introduction />
           </section>
-          <section className="mb-8">
+          <section className="mb-4">
             <FeaturedDishes />
           </section>
-          <section className="mb-8">
+          <section className="mb-4">
             <Gallery />
           </section>
           {/* <section className="mb-32">
