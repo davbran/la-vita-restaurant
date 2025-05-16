@@ -9,13 +9,10 @@ const Introduction: React.FC = () => {
             Benvenuti a La Dolce Vita
           </h2>
           <p className="text-base sm:text-lg mb-4 sm:mb-6 text-charcoal/80 leading-relaxed">
-            Experience the authentic flavors of Southern Italy and Sicily, where traditional recipes 
-            meet modern culinary excellence. Our passionate chefs bring generations of family recipes 
-            to life, using only the finest ingredients sourced locally and from Italy.
+            Our family story begins with the union of Sicilian passion and Welsh heart. Nestled in the vibrant community of Roath, our family-run business brings a slice of Mediterranean sunshine to Cardiff. With roots deeply planted in both the volcanic soils of Sicily and the rolling hills of Wales, we combine these rich cultural heritages to create something truly unique.
           </p>
           <p className="text-base sm:text-lg text-charcoal/80 leading-relaxed">
-            From handmade pasta to wood-fired pizzas, from fresh seafood to traditional desserts, 
-            every dish tells a story of heritage and passion for authentic Italian cuisine.
+            Our father's Sicilian traditions and mother's Welsh warmth infuse everything we do. Each day, we strive to transport you to the sun-drenched shores of Sicily while keeping our feet firmly planted in our beloved Cardiff community. Join us as we share our family's journey and the authentic flavors of the Mediterranean island we're proud to call part of our heritage
           </p>
         </div>
       </div>
