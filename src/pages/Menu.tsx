@@ -36,15 +36,28 @@ const Menu: React.FC = () => {
           </div>
 
           {/* Embedded Menu */}
-          <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-2 shadow-lg border border-primary-100">
+          <div className="backdrop-blur-sm rounded-2xl p-2">
             <iframe
-              src="https://docs.google.com/document/d/e/2PACX-1vSY9iMYrnP07l5Rri5RnVCnMYKQHbmN9T2o6XPym4TIiD1pN_o_tvMydmANEuvi3_KWpLJvXTGZLZF3/pub?embedded=true"
-              className="w-full h-[800px] border-0"
-              title="La Dolce Vita Menu"
-            />
+              src="/Menu Spring 2025 Website.pdf#toolbar=0&navpanes=0"
+              className="w-full h-[800px] rounded-xl"
+              title="La Vita Menu"
+            >
+             
+            </iframe>
+          </div> 
+          <div className="text-center mt-8 sm:mt-12">
+          <button
+                onClick={() => {
+                  window.open('/Menu Spring 2025 Website.pdf', '_blank');
+                }}
+                className="btn-primary rounded-full px-6 sm:px-8 py-2 sm:py-3 text-base sm:text-lg inline-block font-brand"
+              >
+                Download PDF
+              </button>
+            </div>
           </div>
         </div>
-      </div>
+
     </div>
   );
 };
