@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import ReservationButton from './ReservationButton';
 
 const Navigation: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -30,6 +31,7 @@ const Navigation: React.FC = () => {
             <Link to="/contact" className="text-white bg-transparent hover:text-coral transition-colors">
               Contact
             </Link>
+            <ReservationButton />
           </div>
 
           {/* Mobile Menu Button */}
@@ -65,32 +67,33 @@ const Navigation: React.FC = () => {
           <div className="px-2 pt-2 pb-3 space-y-1">
             <Link
               to="/"
-              className="block px-3 py-2 text-white bg-primary-600 hover:text-coral font-brand"
+              className="block px-3 py-2 text-white bg-primary-600 hover:text-coral"
               onClick={() => setIsMenuOpen(false)}
             >
               Home
             </Link>
             <Link
               to="/menu"
-              className="block px-3 py-2 text-white bg-primary-600 hover:text-coral transition-colors font-brand"
+              className="block px-3 py-2 text-white bg-primary-600 hover:text-coral transition-colors"
               onClick={() => setIsMenuOpen(false)}
             >
               Menu
             </Link>
             <Link
               to="/about"
-              className="block px-3 py-2 text-white bg-primary-600 hover:text-coral transition-colors font-brand"
+              className="block px-3 py-2 text-white bg-primary-600 hover:text-coral transition-colors"
               onClick={() => setIsMenuOpen(false)}
             >
               About
             </Link>
             <Link
               to="/contact"
-              className="block px-3 py-2 text-white bg-primary-600 hover:text-coral transition-colors font-brand"
+              className="block px-3 py-2 text-white bg-primary-600 hover:text-coral transition-colors"
               onClick={() => setIsMenuOpen(false)}
             >
               Contact
             </Link>
+            <ReservationButton className="block px-3 py-2 text-white bg-primary-600 hover:text-coral transition-colors -m-5" />
           </div>
         </div>
       </div>

@@ -1,20 +1,6 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import ReservationButton from '../components/ReservationButton';
 const Menu: React.FC = () => {
-  useEffect(() => {
-    // Load GloriaFood script
-    const script = document.createElement('script');
-    script.src = 'https://www.fbgcdn.com/embedder/js/ewm2.js';
-    script.defer = true;
-    script.async = true;
-    document.body.appendChild(script);
-
-    return () => {
-      // Cleanup script on component unmount
-      document.body.removeChild(script);
-    };
-  }, []);
-
   return (
     <div className="min-h-screen bg-wall">
       {/* Hero Section */}
@@ -50,7 +36,9 @@ const Menu: React.FC = () => {
           </div>
 
           {/* Reservation Button */}
-          <ReservationButton />
+          <div className="text-center mb-8">
+            <ReservationButton />
+          </div>
 
           {/* Embedded Menu */}
           <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-2 shadow-lg border border-primary-100">
