@@ -25,8 +25,9 @@ const Footer: React.FC = () => {
           <div>
             <h3 className="text-xl font-brand mb-4 text-mint">Opening Hours</h3>
             <p className="text-primary-100">Monday: Closed</p>
-            <p className="text-primary-100">Tuesday-Friday: 17:00-22:00</p>
-            <p className="text-primary-100">Saturday-Sunday: 12:00-15:00 & 17:00-22:00</p>
+            <p className="text-primary-100">Tuesday-Friday: 17:00-21:30</p>
+            <p className="text-primary-100">Saturday: 12:00-15:00 & 17:00-21:30</p>
+            <p className="text-primary-100">Sunday: 12:00-16:00</p>
           </div>
 
           {/* Quick Links */}
