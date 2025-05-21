@@ -1,4 +1,5 @@
 import React from 'react';
+import ReservationButton from '../components/ReservationButton';
 
 const About: React.FC = () => {
   return (
@@ -87,9 +88,7 @@ const About: React.FC = () => {
             Whether you're joining us for a romantic dinner, family celebration, or casual meal, 
             we look forward to sharing our passion for Italian cuisine with you.
           </p>
-          <a href="/contact" className="inline-block bg-accent-400 hover:bg-accent-500 text-white text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 rounded-full shadow-lg hover:shadow-xl transition-all font-brand">
-            Make a Reservation
-          </a>
+          <ReservationButton />
         </section>
       </div>
     </div>

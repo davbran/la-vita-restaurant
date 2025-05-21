@@ -3,6 +3,7 @@ import Introduction from '../components/home/Introduction';
 import FeaturedDishes from '../components/home/FeaturedDishes';
 // import Testimonials from '../components/home/Testimonials';
 import Gallery from '../components/home/Gallery';
+import ReservationButton from '../components/ReservationButton';
 
 const Home: React.FC = () => {
   return (
@@ -22,12 +23,7 @@ const Home: React.FC = () => {
           <p className="text-2xl md:text-3xl text-white mb-8 font-brand drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
             Authentic Southern Italian Cuisine in Cardiff
           </p>
-          <a 
-            href="/contact" 
-            className="inline-block bg-accent-400 hover:bg-accent-500 text-white text-lg px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all font-brand"
-          >
-            Book a Table
-          </a>
+          <ReservationButton />
         </div>
       </div>
 
