@@ -10,7 +10,7 @@ const Modal: React.FC<ModalProps> = ({ isOpen, onClose, children }) => {
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center">
+    <div className="fixed inset-0 z-50 flex items-center justify-center ">
       {/* Backdrop */}
       <div 
         className="fixed inset-0 bg-black/50 backdrop-blur-sm"
@@ -22,7 +22,7 @@ const Modal: React.FC<ModalProps> = ({ isOpen, onClose, children }) => {
         {/* Close Button */}
         <button
           onClick={onClose}
-          className="absolute -top-4 -right-4 bg-coral text-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-primary-600 transition-colors z-10"
+          className="absolute top-2 right-4 bg-coral text-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-primary-600 transition-colors z-10"
         >
           ×
         </button>
