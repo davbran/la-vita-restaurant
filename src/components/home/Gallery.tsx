@@ -16,11 +16,6 @@ const galleryImages = [
     src: '/images/gallery/happyhour.jpg', 
     alt: 'Dessert'
   },
-  {
-    id: 4,
-    src: '/images/gallery/lunch-menu.jpg',
-    alt: 'Italian Menu'
-  },
 ];
 
 const Gallery: React.FC = () => {
@@ -41,10 +36,6 @@ const Gallery: React.FC = () => {
   return (
     <section className="py-12 bg-wall">
       <div className="container mx-auto px-4">
-        {/* <h2 className="text-2xl sm:text-3xl md:text-4xl font-brand font-semibold text-center mb-6 sm:mb-8 text-charcoal">
-          What's on!
-        </h2> */}
-
         <div className="relative max-w-md mx-auto">
           {/* Image Container */}
           <div className="relative rounded-lg overflow-hidden shadow-lg">

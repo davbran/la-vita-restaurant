@@ -59,9 +59,9 @@ const Contact: React.FC = () => {
               <h3 className="text-xl sm:text-2xl font-brand text-charcoal mt-6 sm:mt-8 mb-3 sm:mb-4">Opening Hours</h3>
               <div className="space-y-1 sm:space-y-2 text-charcoal/80">
                 <p className="text-sm sm:text-base">Monday: Closed</p>
-                <p className="text-sm sm:text-base">Tuesday-Friday: 17:00-21:30</p>
-                <p className="text-sm sm:text-base">Saturday: 12:00-15:00 & 17:00-21:30</p>
-                <p className="text-sm sm:text-base">Sunday: 12:00-16:00</p>
+                <p className="text-sm sm:text-base">Tuesday-Thursday: 17:00-21:30</p>
+                <p className="text-sm sm:text-base">Friday-Saturday: 12:00-15:00 & 17:00-21:30</p>
+                <p className="text-sm sm:text-base">Sunday: 12:00-15:00 & 17:00-21:00</p>
               </div>
 
               <div className="mt-6 sm:mt-8">

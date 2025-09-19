@@ -1,5 +1,6 @@
 import React from 'react';
 import ReservationButton from '../components/ReservationButton';
+import EarlyBirdMenu from '../components/home/EarlyBirdMenu';
 const Menu: React.FC = () => {
   return (
     <div className="min-h-screen bg-wall">
@@ -48,6 +49,7 @@ const Menu: React.FC = () => {
               title="La Dolce Vita Menu"
             />
           </div>
+            <EarlyBirdMenu />
         </div>
       </div>
     </div>
